@@ -91,7 +91,7 @@ journalctl -u tgbot -f      # смотреть логи
 
 ## Username бота
 
-`@stvt_24_var33_bot` *(если занят — указать актуальный username)*.
+`@stvt_24_var33_bot`
 
 ## Структура проекта
 
